@@ -11,6 +11,6 @@
 User should be redirected to the dashboard.
 
 **Actual Result:**  
-(To be filled after testing)
+User is redirected to the dashboard.
 
-**Status:** Pending
+**Status:** Pass
